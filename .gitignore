@@ -1,0 +1,14 @@
+node_modules/
+client/node_modules/
+server/node_modules/
+tmp/
+clearcut-pro/node_modules/
+clearcut-pro/client/node_modules/
+clearcut-pro/server/node_modules/
+clearcut-pro/tmp/
+toolkit/node_modules/
+toolkit/client/node_modules/
+toolkit/server/node_modules/
+toolkit/tmp/
+.env
+.DS_Store
